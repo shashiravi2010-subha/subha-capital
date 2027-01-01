@@ -1,50 +1,50 @@
 {
-  "generated_at": "31 Dec 2026 05:45 PM IST",
+  "generated_at": "01 Jan 2027 04:38 PM IST",
   "phase": "CLOSED",
   "phase_label": "Market Closed \u2014 EOD Data",
   "market_status": "CLOSED",
   "market": {
     "nifty50": {
-      "ltp": 25309.9,
-      "chg": 0.92,
-      "pts": 231.25,
-      "prev": 25078.65
+      "ltp": 25275.5,
+      "chg": -0.14,
+      "pts": -34.4,
+      "prev": 25309.9
     },
     "vix": {
-      "ltp": 13.39,
-      "chg": 13.39,
+      "ltp": 13.37,
+      "chg": 13.37,
       "prev": 0.0,
       "status": "13-16 CAUTION",
       "source": "Yahoo"
     },
-    "bias": "BULLISH"
+    "bias": "NEUTRAL"
   },
   "gift_nifty": {
-    "ltp": 25309.9,
-    "chg": 0.14,
-    "bias": "FLAT \u2014 WAIT",
+    "ltp": 25275.5,
+    "chg": 0.78,
+    "bias": "GAP UP \u25b2 BULLISH",
     "source": "^NSEI"
   },
   "pre_market": {
-    "analysis": "Gift Nifty FLAT \u2014 WAIT. BULLISH bias. VIX 13.39.",
+    "analysis": "Gift Nifty GAP UP \u25b2 BULLISH. NEUTRAL bias. VIX 13.37.",
     "top_gainers": [
       {
-        "sym": "VEDL",
-        "ltp": 229.0,
-        "chg": 5.34,
-        "sec": "METAL"
+        "sym": "EICHERMOT",
+        "ltp": 8846.0,
+        "chg": 4.25,
+        "sec": "AUTO"
       },
       {
         "sym": "HAVELLS",
-        "ltp": 210.04,
-        "chg": 4.74,
+        "ltp": 215.05,
+        "chg": 2.39,
         "sec": "CONSUMER"
       },
       {
-        "sym": "BAJAJ-AUTO",
-        "ltp": 10840.0,
-        "chg": 4.23,
-        "sec": "AUTO"
+        "sym": "NESTLEIND",
+        "ltp": 1310.0,
+        "chg": 2.04,
+        "sec": "FMCG"
       }
     ],
     "top_losers": [
@@ -55,25 +55,25 @@
         "sec": "FINANCE"
       },
       {
-        "sym": "ULTRACEMCO",
-        "ltp": 11590.0,
-        "chg": -3.38,
-        "sec": "CEMENT"
+        "sym": "BHEL",
+        "ltp": 430.0,
+        "chg": -2.99,
+        "sec": "INFRA"
       },
       {
-        "sym": "VOLTAS",
-        "ltp": 1074.4,
-        "chg": -3.19,
-        "sec": "CONSUMER"
+        "sym": "SBILIFE",
+        "ltp": 1677.7,
+        "chg": -2.74,
+        "sec": "FINANCE"
       }
     ]
   },
   "finnifty": {
-    "ltp": 28216.0,
-    "chg": 1.29,
-    "pts": 360.5,
-    "prev": 27855.5,
-    "atm": 28200,
+    "ltp": 28169.05,
+    "chg": -0.17,
+    "pts": -46.95,
+    "prev": 28216.0,
+    "atm": 28150,
     "orb_open": 0,
     "orb_high": 0,
     "orb_low": 0,
@@ -88,501 +88,419 @@
   },
   "sectors": [
     {
-      "name": "METAL",
-      "chg": 2.49,
-      "leader": "VEDL",
-      "leader_price": 229.0,
-      "leader_chg": 5.34,
-      "stocks": [
-        {
-          "sym": "TATASTEEL",
-          "ltp": 156.8,
-          "chg": 1.12
-        },
-        {
-          "sym": "JSWSTEEL",
-          "ltp": 1307.1,
-          "chg": 1.58
-        },
-        {
-          "sym": "HINDALCO",
-          "ltp": 908.95,
-          "chg": 3.87
-        },
-        {
-          "sym": "COALINDIA",
-          "ltp": 387.0,
-          "chg": 0.52
-        },
-        {
-          "sym": "VEDL",
-          "ltp": 229.0,
-          "chg": 5.34
-        }
-      ]
-    },
-    {
-      "name": "REALTY",
-      "chg": 1.92,
-      "leader": "DLF",
-      "leader_price": 788.15,
-      "leader_chg": 1.92,
-      "stocks": [
-        {
-          "sym": "DLF",
-          "ltp": 788.15,
-          "chg": 1.92
-        }
-      ]
-    },
-    {
-      "name": "INFRA",
-      "chg": 1.71,
-      "leader": "BHEL",
-      "leader_price": 443.25,
-      "leader_chg": 4.05,
-      "stocks": [
-        {
-          "sym": "LT",
-          "ltp": 4200.0,
-          "chg": 0.3
-        },
-        {
-          "sym": "ADANIPORTS",
-          "ltp": 1858.0,
-          "chg": 1.2
-        },
-        {
-          "sym": "BEL",
-          "ltp": 406.3,
-          "chg": 1.27
-        },
-        {
-          "sym": "BHEL",
-          "ltp": 443.25,
-          "chg": 4.05
-        }
-      ]
-    },
-    {
-      "name": "AUTO",
-      "chg": 1.64,
-      "leader": "BAJAJ-AUTO",
-      "leader_price": 10840.0,
-      "leader_chg": 4.23,
-      "stocks": [
-        {
-          "sym": "MARUTI",
-          "ltp": 12878.0,
-          "chg": 0.59
-        },
-        {
-          "sym": "MM",
-          "ltp": 3480.3,
-          "chg": 2.27
-        },
-        {
-          "sym": "TATAMOTORS",
-          "ltp": 246.4,
-          "chg": -1.22
-        },
-        {
-          "sym": "BAJAJ-AUTO",
-          "ltp": 10840.0,
-          "chg": 4.23
-        },
-        {
-          "sym": "HEROMOTOCO",
-          "ltp": 5330.0,
-          "chg": 2.34
-        }
-      ]
-    },
-    {
       "name": "FMCG",
-      "chg": 1.28,
-      "leader": "DABUR",
-      "leader_price": 376.95,
-      "leader_chg": 3.27,
+      "chg": 0.36,
+      "leader": "NESTLEIND",
+      "leader_price": 1310.0,
+      "leader_chg": 2.04,
       "stocks": [
         {
           "sym": "HINDUNILVR",
-          "ltp": 2122.0,
-          "chg": 0.87
+          "ltp": 2134.8,
+          "chg": 0.6
         },
         {
           "sym": "ITC",
-          "ltp": 296.3,
-          "chg": 1.09
+          "ltp": 297.25,
+          "chg": 0.32
         },
         {
           "sym": "BRITANNIA",
-          "ltp": 4594.4,
-          "chg": 1.65
+          "ltp": 4599.0,
+          "chg": 0.1
         },
         {
           "sym": "NESTLEIND",
-          "ltp": 1283.8,
-          "chg": -0.49
+          "ltp": 1310.0,
+          "chg": 2.04
         },
         {
           "sym": "DABUR",
-          "ltp": 376.95,
-          "chg": 3.27
-        }
-      ]
-    },
-    {
-      "name": "BANKING",
-      "chg": 1.01,
-      "leader": "KOTAKBANK",
-      "leader_price": 521.7,
-      "leader_chg": 3.04,
-      "stocks": [
-        {
-          "sym": "HDFCBANK",
-          "ltp": 847.9,
-          "chg": 1.94
-        },
-        {
-          "sym": "ICICIBANK",
-          "ltp": 1623.8,
-          "chg": 0.73
-        },
-        {
-          "sym": "SBIN",
-          "ltp": 1083.0,
-          "chg": 1.05
-        },
-        {
-          "sym": "AXISBANK",
-          "ltp": 1401.7,
-          "chg": 0.44
-        },
-        {
-          "sym": "KOTAKBANK",
-          "ltp": 521.7,
-          "chg": 3.04
-        },
-        {
-          "sym": "INDUSINDBK",
-          "ltp": 1008.3,
-          "chg": -1.15
-        }
-      ]
-    },
-    {
-      "name": "IT",
-      "chg": 1.01,
-      "leader": "TCS",
-      "leader_price": 2518.9,
-      "leader_chg": 3.56,
-      "stocks": [
-        {
-          "sym": "INFY",
-          "ltp": 1086.4,
-          "chg": -0.15
-        },
-        {
-          "sym": "TCS",
-          "ltp": 2518.9,
-          "chg": 3.56
-        },
-        {
-          "sym": "WIPRO",
-          "ltp": 185.26,
-          "chg": -1.43
-        },
-        {
-          "sym": "HCLTECH",
-          "ltp": 1434.5,
-          "chg": 2.68
-        },
-        {
-          "sym": "TECHM",
-          "ltp": 918.0,
-          "chg": 1.29
-        },
-        {
-          "sym": "LTIM",
-          "ltp": 4104.0,
-          "chg": 0.1
+          "ltp": 372.2,
+          "chg": -1.26
         }
       ]
     },
     {
       "name": "FINANCE",
-      "chg": 0.99,
-      "leader": "RECLTD",
-      "leader_price": 408.2,
-      "leader_chg": 3.32,
+      "chg": 0.19,
+      "leader": "BAJAJFINSV",
+      "leader_price": 1804.9,
+      "leader_chg": -0.98,
       "stocks": [
         {
           "sym": "BAJFINANCE",
-          "ltp": 1104.1,
-          "chg": -1.01
+          "ltp": 1102.0,
+          "chg": -0.19
         },
         {
           "sym": "BAJAJFINSV",
-          "ltp": 1822.7,
-          "chg": 0.16
+          "ltp": 1804.9,
+          "chg": -0.98
         },
         {
           "sym": "CHOLAFIN",
-          "ltp": 1732.0,
-          "chg": 1.17
+          "ltp": 1742.7,
+          "chg": 0.62
         },
         {
           "sym": "PFC",
-          "ltp": 308.6,
-          "chg": 1.31
+          "ltp": 310.5,
+          "chg": 0.62
         },
         {
           "sym": "RECLTD",
-          "ltp": 408.2,
-          "chg": 3.32
-        }
-      ]
-    },
-    {
-      "name": "TELECOM",
-      "chg": 0.26,
-      "leader": "BHARTIARTL",
-      "leader_price": 1962.0,
-      "leader_chg": 0.26,
-      "stocks": [
-        {
-          "sym": "BHARTIARTL",
-          "ltp": 1962.0,
-          "chg": 0.26
-        }
-      ]
-    },
-    {
-      "name": "ENERGY",
-      "chg": 0.08,
-      "leader": "NTPC",
-      "leader_price": 316.0,
-      "leader_chg": 1.18,
-      "stocks": [
-        {
-          "sym": "RELIANCE",
-          "ltp": 1231.0,
-          "chg": 0.84
-        },
-        {
-          "sym": "ONGC",
-          "ltp": 217.33,
-          "chg": -1.01
-        },
-        {
-          "sym": "BPCL",
-          "ltp": 295.0,
-          "chg": -0.34
-        },
-        {
-          "sym": "NTPC",
-          "ltp": 316.0,
-          "chg": 1.18
-        },
-        {
-          "sym": "POWERGRID",
-          "ltp": 272.9,
-          "chg": -0.29
+          "ltp": 411.85,
+          "chg": 0.89
         }
       ]
     },
     {
       "name": "CONSUMER",
-      "chg": -0.03,
+      "chg": 0.16,
       "leader": "DMART",
-      "leader_price": 29000.0,
-      "leader_chg": -1.73,
+      "leader_price": 28745.0,
+      "leader_chg": -0.88,
       "stocks": [
         {
           "sym": "TITAN",
-          "ltp": 4721.0,
-          "chg": -1.55
+          "ltp": 4750.0,
+          "chg": 0.61
         },
         {
           "sym": "ASIANPAINT",
-          "ltp": 2451.1,
-          "chg": 1.29
+          "ltp": 2451.0,
+          "chg": -0.0
         },
         {
           "sym": "DMART",
-          "ltp": 29000.0,
-          "chg": -1.73
+          "ltp": 28745.0,
+          "chg": -0.88
         },
         {
           "sym": "TRENT",
-          "ltp": 1661.9,
-          "chg": 0.97
+          "ltp": 1675.8,
+          "chg": 0.84
         },
         {
           "sym": "ZOMATO",
-          "ltp": 417.0,
-          "chg": 0.85
-        }
-      ]
-    },
-    {
-      "name": "PHARMA",
-      "chg": -1.43,
-      "leader": "SUNPHARMA",
-      "leader_price": 2136.0,
-      "leader_chg": -3.18,
-      "stocks": [
-        {
-          "sym": "SUNPHARMA",
-          "ltp": 2136.0,
-          "chg": -3.18
-        },
-        {
-          "sym": "DRREDDY",
-          "ltp": 1314.8,
-          "chg": -0.76
-        },
-        {
-          "sym": "CIPLA",
-          "ltp": 1508.3,
-          "chg": -0.34
-        },
-        {
-          "sym": "DIVISLAB",
-          "ltp": 13080.0,
-          "chg": -1.58
-        },
-        {
-          "sym": "AUROPHARMA",
-          "ltp": 1922.6,
-          "chg": -1.3
+          "ltp": 417.95,
+          "chg": 0.23
         }
       ]
     },
     {
       "name": "CEMENT",
-      "chg": -1.79,
-      "leader": "ULTRACEMCO",
-      "leader_price": 11590.0,
-      "leader_chg": -3.38,
+      "chg": 0.14,
+      "leader": "AMBUJACEM",
+      "leader_price": 321.85,
+      "leader_chg": 0.58,
       "stocks": [
         {
           "sym": "ULTRACEMCO",
-          "ltp": 11590.0,
-          "chg": -3.38
+          "ltp": 11529.0,
+          "chg": -0.53
         },
         {
           "sym": "GRASIM",
-          "ltp": 3120.2,
-          "chg": -1.76
+          "ltp": 3132.0,
+          "chg": 0.38
         },
         {
           "sym": "AMBUJACEM",
-          "ltp": 320.0,
-          "chg": -0.22
+          "ltp": 321.85,
+          "chg": 0.58
+        }
+      ]
+    },
+    {
+      "name": "TELECOM",
+      "chg": 0.06,
+      "leader": "BHARTIARTL",
+      "leader_price": 1963.1,
+      "leader_chg": 0.06,
+      "stocks": [
+        {
+          "sym": "BHARTIARTL",
+          "ltp": 1963.1,
+          "chg": 0.06
+        }
+      ]
+    },
+    {
+      "name": "AUTO",
+      "chg": -0.03,
+      "leader": "HEROMOTOCO",
+      "leader_price": 5260.0,
+      "leader_chg": -1.31,
+      "stocks": [
+        {
+          "sym": "MARUTI",
+          "ltp": 13000.0,
+          "chg": 0.95
+        },
+        {
+          "sym": "MM",
+          "ltp": 3467.3,
+          "chg": -0.37
+        },
+        {
+          "sym": "TATAMOTORS",
+          "ltp": 247.75,
+          "chg": 0.55
+        },
+        {
+          "sym": "BAJAJ-AUTO",
+          "ltp": 10845.0,
+          "chg": 0.05
+        },
+        {
+          "sym": "HEROMOTOCO",
+          "ltp": 5260.0,
+          "chg": -1.31
+        }
+      ]
+    },
+    {
+      "name": "BANKING",
+      "chg": -0.16,
+      "leader": "AXISBANK",
+      "leader_price": 1423.2,
+      "leader_chg": 1.53,
+      "stocks": [
+        {
+          "sym": "HDFCBANK",
+          "ltp": 842.5,
+          "chg": -0.64
+        },
+        {
+          "sym": "ICICIBANK",
+          "ltp": 1627.4,
+          "chg": 0.22
+        },
+        {
+          "sym": "SBIN",
+          "ltp": 1070.0,
+          "chg": -1.2
+        },
+        {
+          "sym": "AXISBANK",
+          "ltp": 1423.2,
+          "chg": 1.53
+        },
+        {
+          "sym": "KOTAKBANK",
+          "ltp": 519.1,
+          "chg": -0.5
+        },
+        {
+          "sym": "INDUSINDBK",
+          "ltp": 1004.5,
+          "chg": -0.38
+        }
+      ]
+    },
+    {
+      "name": "PHARMA",
+      "chg": -0.41,
+      "leader": "CIPLA",
+      "leader_price": 1482.1,
+      "leader_chg": -1.74,
+      "stocks": [
+        {
+          "sym": "SUNPHARMA",
+          "ltp": 2139.0,
+          "chg": 0.14
+        },
+        {
+          "sym": "DRREDDY",
+          "ltp": 1313.8,
+          "chg": -0.08
+        },
+        {
+          "sym": "CIPLA",
+          "ltp": 1482.1,
+          "chg": -1.74
+        },
+        {
+          "sym": "DIVISLAB",
+          "ltp": 13097.0,
+          "chg": 0.13
+        },
+        {
+          "sym": "AUROPHARMA",
+          "ltp": 1913.2,
+          "chg": -0.49
+        }
+      ]
+    },
+    {
+      "name": "ENERGY",
+      "chg": -0.54,
+      "leader": "BPCL",
+      "leader_price": 288.8,
+      "leader_chg": -2.1,
+      "stocks": [
+        {
+          "sym": "RELIANCE",
+          "ltp": 1230.7,
+          "chg": -0.02
+        },
+        {
+          "sym": "ONGC",
+          "ltp": 216.65,
+          "chg": -0.31
+        },
+        {
+          "sym": "BPCL",
+          "ltp": 288.8,
+          "chg": -2.1
+        },
+        {
+          "sym": "NTPC",
+          "ltp": 315.9,
+          "chg": -0.03
+        },
+        {
+          "sym": "POWERGRID",
+          "ltp": 272.25,
+          "chg": -0.24
+        }
+      ]
+    },
+    {
+      "name": "METAL",
+      "chg": -0.62,
+      "leader": "VEDL",
+      "leader_price": 225.06,
+      "leader_chg": -1.72,
+      "stocks": [
+        {
+          "sym": "TATASTEEL",
+          "ltp": 155.2,
+          "chg": -1.02
+        },
+        {
+          "sym": "JSWSTEEL",
+          "ltp": 1296.7,
+          "chg": -0.8
+        },
+        {
+          "sym": "HINDALCO",
+          "ltp": 906.0,
+          "chg": -0.32
+        },
+        {
+          "sym": "COALINDIA",
+          "ltp": 390.0,
+          "chg": 0.78
+        },
+        {
+          "sym": "VEDL",
+          "ltp": 225.06,
+          "chg": -1.72
+        }
+      ]
+    },
+    {
+      "name": "IT",
+      "chg": -0.75,
+      "leader": "HCLTECH",
+      "leader_price": 1418.0,
+      "leader_chg": -1.15,
+      "stocks": [
+        {
+          "sym": "INFY",
+          "ltp": 1074.0,
+          "chg": -1.14
+        },
+        {
+          "sym": "TCS",
+          "ltp": 2506.0,
+          "chg": -0.51
+        },
+        {
+          "sym": "WIPRO",
+          "ltp": 184.0,
+          "chg": -0.68
+        },
+        {
+          "sym": "HCLTECH",
+          "ltp": 1418.0,
+          "chg": -1.15
+        },
+        {
+          "sym": "TECHM",
+          "ltp": 914.5,
+          "chg": -0.38
+        },
+        {
+          "sym": "LTIM",
+          "ltp": 4078.1,
+          "chg": -0.63
+        }
+      ]
+    },
+    {
+      "name": "REALTY",
+      "chg": -1.03,
+      "leader": "DLF",
+      "leader_price": 780.0,
+      "leader_chg": -1.03,
+      "stocks": [
+        {
+          "sym": "DLF",
+          "ltp": 780.0,
+          "chg": -1.03
+        }
+      ]
+    },
+    {
+      "name": "INFRA",
+      "chg": -1.42,
+      "leader": "BHEL",
+      "leader_price": 430.0,
+      "leader_chg": -2.99,
+      "stocks": [
+        {
+          "sym": "LT",
+          "ltp": 4193.5,
+          "chg": -0.15
+        },
+        {
+          "sym": "ADANIPORTS",
+          "ltp": 1817.9,
+          "chg": -2.16
+        },
+        {
+          "sym": "BEL",
+          "ltp": 404.75,
+          "chg": -0.38
+        },
+        {
+          "sym": "BHEL",
+          "ltp": 430.0,
+          "chg": -2.99
         }
       ]
     }
   ],
   "long": [
     {
-      "sym": "TVSMOTOR",
-      "sec": "AUTO",
-      "ltp": 5185.0,
-      "chg": -0.05,
-      "open": 5180.0,
-      "high": 5185.0,
-      "low": 5080.0,
-      "vwap": 5095.77,
-      "orb_high": 5185.0,
-      "orb_low": 5080.0,
-      "orb_mid": 5132.5,
-      "orb_range": 105.0,
+      "sym": "BAJFINANCE",
+      "sec": "FINANCE",
+      "ltp": 1102.0,
+      "chg": -0.19,
+      "open": 1099.2,
+      "high": 1107.4,
+      "low": 1087.5,
+      "vwap": 1085.24,
+      "orb_high": 1107.4,
+      "orb_low": 1087.5,
+      "orb_mid": 1097.45,
+      "orb_range": 19.9,
       "score": 5,
-      "rsi": 61,
-      "vol_ratio": 0.7,
-      "conds": {
-        "EMA20": true,
-        "SUPERT": true,
-        "RSI": true,
-        "MACD": true,
-        "VOL": false,
-        "VWAP": true
-      },
-      "entry": 5185.05,
-      "sl": 5132.45,
-      "t1": 5237.55,
-      "t2": 5290.05,
-      "gtt_trigger": 5185.05,
-      "gtt_limit": 5185.1,
-      "sl_trigger": 5132.45,
-      "sl_limit": 5132.4,
-      "qty": 57,
-      "risk_per_share": 52.6,
-      "max_risk": 2998.0,
-      "potential_profit": 2992.0,
-      "confirmation": "PENDING",
-      "side": "LONG",
-      "bias": "BULLISH",
-      "phase": "CLOSED"
-    },
-    {
-      "sym": "ABB",
-      "sec": "INFRA",
-      "ltp": 7599.0,
-      "chg": 2.4,
-      "open": 7499.0,
-      "high": 7600.0,
-      "low": 7394.0,
-      "vwap": 7497.88,
-      "orb_high": 7600.0,
-      "orb_low": 7394.0,
-      "orb_mid": 7497.0,
-      "orb_range": 206.0,
-      "score": 5,
-      "rsi": 62,
-      "vol_ratio": 0.4,
-      "conds": {
-        "EMA20": true,
-        "SUPERT": true,
-        "RSI": true,
-        "MACD": true,
-        "VOL": false,
-        "VWAP": true
-      },
-      "entry": 7600.05,
-      "sl": 7496.95,
-      "t1": 7703.05,
-      "t2": 7806.05,
-      "gtt_trigger": 7600.05,
-      "gtt_limit": 7600.1,
-      "sl_trigger": 7496.95,
-      "sl_limit": 7496.9,
-      "qty": 27,
-      "risk_per_share": 103.1,
-      "max_risk": 2784.0,
-      "potential_profit": 2781.0,
-      "confirmation": "PENDING",
-      "side": "LONG",
-      "bias": "BULLISH",
-      "phase": "CLOSED"
-    },
-    {
-      "sym": "SIEMENS",
-      "sec": "INFRA",
-      "ltp": 3781.3,
-      "chg": 0.96,
-      "open": 3735.5,
-      "high": 3796.0,
-      "low": 3687.0,
-      "vwap": 3800.59,
-      "orb_high": 3796.0,
-      "orb_low": 3687.0,
-      "orb_mid": 3741.5,
-      "orb_range": 109.0,
-      "score": 4,
-      "rsi": 58,
+      "rsi": 57,
       "vol_ratio": 0.3,
       "conds": {
         "EMA20": true,
@@ -590,38 +508,120 @@
         "RSI": true,
         "MACD": true,
         "VOL": false,
-        "VWAP": false
+        "VWAP": true
       },
-      "entry": 3796.05,
-      "sl": 3741.45,
-      "t1": 3850.55,
-      "t2": 3905.05,
-      "gtt_trigger": 3796.05,
-      "gtt_limit": 3796.1,
-      "sl_trigger": 3741.45,
-      "sl_limit": 3741.4,
-      "qty": 54,
-      "risk_per_share": 54.6,
-      "max_risk": 2948.0,
-      "potential_profit": 2943.0,
+      "entry": 1107.45,
+      "sl": 1097.4,
+      "t1": 1117.4,
+      "t2": 1127.35,
+      "gtt_trigger": 1107.45,
+      "gtt_limit": 1107.5,
+      "sl_trigger": 1097.4,
+      "sl_limit": 1097.35,
+      "qty": 297,
+      "risk_per_share": 10.05,
+      "max_risk": 2985.0,
+      "potential_profit": 2955.0,
       "confirmation": "PENDING",
       "side": "LONG",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     },
     {
-      "sym": "HEROMOTOCO",
-      "sec": "AUTO",
-      "ltp": 5330.0,
-      "chg": 2.34,
-      "open": 5264.0,
-      "high": 5355.0,
-      "low": 5178.0,
+      "sym": "ZOMATO",
+      "sec": "CONSUMER",
+      "ltp": 417.95,
+      "chg": 0.23,
+      "open": 414.0,
+      "high": 419.5,
+      "low": 413.55,
+      "vwap": 403.48,
+      "orb_high": 419.5,
+      "orb_low": 413.55,
+      "orb_mid": 416.52,
+      "orb_range": 5.95,
+      "score": 5,
+      "rsi": 69,
+      "vol_ratio": 0.6,
+      "conds": {
+        "EMA20": true,
+        "SUPERT": true,
+        "RSI": true,
+        "MACD": true,
+        "VOL": false,
+        "VWAP": true
+      },
+      "entry": 419.55,
+      "sl": 416.47,
+      "t1": 422.53,
+      "t2": 425.5,
+      "gtt_trigger": 419.55,
+      "gtt_limit": 419.6,
+      "sl_trigger": 416.47,
+      "sl_limit": 416.42,
+      "qty": 972,
+      "risk_per_share": 3.08,
+      "max_risk": 2994.0,
+      "potential_profit": 2897.0,
+      "confirmation": "PENDING",
+      "side": "LONG",
+      "bias": "NEUTRAL",
+      "phase": "CLOSED"
+    },
+    {
+      "sym": "GRASIM",
+      "sec": "CEMENT",
+      "ltp": 3132.0,
+      "chg": 0.38,
+      "open": 3132.3,
+      "high": 3145.0,
+      "low": 3105.3,
+      "vwap": 3116.1,
+      "orb_high": 3145.0,
+      "orb_low": 3105.3,
+      "orb_mid": 3125.15,
+      "orb_range": 39.7,
+      "score": 5,
+      "rsi": 51,
+      "vol_ratio": 0.5,
+      "conds": {
+        "EMA20": true,
+        "SUPERT": true,
+        "RSI": true,
+        "MACD": true,
+        "VOL": false,
+        "VWAP": true
+      },
+      "entry": 3145.05,
+      "sl": 3125.1,
+      "t1": 3164.9,
+      "t2": 3184.75,
+      "gtt_trigger": 3145.05,
+      "gtt_limit": 3145.1,
+      "sl_trigger": 3125.1,
+      "sl_limit": 3125.05,
+      "qty": 150,
+      "risk_per_share": 19.95,
+      "max_risk": 2992.0,
+      "potential_profit": 2977.0,
+      "confirmation": "PENDING",
+      "side": "LONG",
+      "bias": "NEUTRAL",
+      "phase": "CLOSED"
+    },
+    {
+      "sym": "ICICIPRULI",
+      "sec": "FINANCE",
+      "ltp": 96.09,
+      "chg": -3.91,
+      "open": 96.09,
+      "high": 96.09,
+      "low": 96.09,
       "vwap": 0,
-      "orb_high": 5355.0,
-      "orb_low": 5178.0,
-      "orb_mid": 5266.5,
-      "orb_range": 177.0,
+      "orb_high": 96.09,
+      "orb_low": 96.09,
+      "orb_mid": 96.09,
+      "orb_range": 0.0,
       "score": 3,
       "rsi": 50,
       "vol_ratio": 1.0,
@@ -633,36 +633,36 @@
         "VOL": false,
         "VWAP": false
       },
-      "entry": 5355.05,
-      "sl": 5266.45,
-      "t1": 5443.55,
-      "t2": 5532.05,
-      "gtt_trigger": 5355.05,
-      "gtt_limit": 5355.1,
-      "sl_trigger": 5266.45,
-      "sl_limit": 5266.4,
-      "qty": 33,
-      "risk_per_share": 88.6,
-      "max_risk": 2924.0,
-      "potential_profit": 2920.0,
+      "entry": 96.14,
+      "sl": 96.04,
+      "t1": 96.14,
+      "t2": 96.14,
+      "gtt_trigger": 96.14,
+      "gtt_limit": 96.19,
+      "sl_trigger": 96.04,
+      "sl_limit": 95.99,
+      "qty": 5200,
+      "risk_per_share": 0.1,
+      "max_risk": 520.0,
+      "potential_profit": 0.0,
       "confirmation": "PENDING",
       "side": "LONG",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     },
     {
-      "sym": "EICHERMOT",
-      "sec": "AUTO",
-      "ltp": 8485.5,
-      "chg": 1.47,
-      "open": 8400.0,
-      "high": 8521.0,
-      "low": 8247.0,
+      "sym": "CHOLAFIN",
+      "sec": "FINANCE",
+      "ltp": 1742.7,
+      "chg": 0.62,
+      "open": 1728.7,
+      "high": 1751.0,
+      "low": 1713.9,
       "vwap": 0,
-      "orb_high": 8521.0,
-      "orb_low": 8247.0,
-      "orb_mid": 8384.0,
-      "orb_range": 274.0,
+      "orb_high": 1751.0,
+      "orb_low": 1713.9,
+      "orb_mid": 1732.45,
+      "orb_range": 37.1,
       "score": 3,
       "rsi": 50,
       "vol_ratio": 1.0,
@@ -674,248 +674,248 @@
         "VOL": false,
         "VWAP": false
       },
-      "entry": 8521.05,
-      "sl": 8383.95,
-      "t1": 8658.05,
-      "t2": 8795.05,
-      "gtt_trigger": 8521.05,
-      "gtt_limit": 8521.1,
-      "sl_trigger": 8383.95,
-      "sl_limit": 8383.9,
-      "qty": 21,
-      "risk_per_share": 137.1,
-      "max_risk": 2879.0,
-      "potential_profit": 2877.0,
+      "entry": 1751.05,
+      "sl": 1732.4,
+      "t1": 1769.6,
+      "t2": 1788.15,
+      "gtt_trigger": 1751.05,
+      "gtt_limit": 1751.1,
+      "sl_trigger": 1732.4,
+      "sl_limit": 1732.35,
+      "qty": 159,
+      "risk_per_share": 18.65,
+      "max_risk": 2965.0,
+      "potential_profit": 2949.0,
       "confirmation": "PENDING",
       "side": "LONG",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     }
   ],
   "short": [
     {
-      "sym": "ULTRACEMCO",
-      "sec": "CEMENT",
-      "ltp": 11590.0,
-      "chg": -3.38,
-      "open": 11769.0,
-      "high": 11821.0,
-      "low": 11411.0,
-      "vwap": 12002.49,
-      "orb_high": 11821.0,
-      "orb_low": 11411.0,
-      "orb_mid": 11616.0,
-      "orb_range": 410.0,
-      "score": 6,
-      "rsi": 41,
-      "vol_ratio": 1.6,
+      "sym": "INFY",
+      "sec": "IT",
+      "ltp": 1074.0,
+      "chg": -1.14,
+      "open": 1090.1,
+      "high": 1095.4,
+      "low": 1072.5,
+      "vwap": 1164.8,
+      "orb_high": 1095.4,
+      "orb_low": 1072.5,
+      "orb_mid": 1083.95,
+      "orb_range": 22.9,
+      "score": 5,
+      "rsi": 36,
+      "vol_ratio": 0.4,
       "conds": {
         "EMA20": true,
         "SUPERT": true,
         "RSI": true,
         "MACD": true,
-        "VOL": true,
+        "VOL": false,
         "VWAP": true
       },
-      "entry": 11410.95,
-      "sl": 11616.05,
-      "t1": 11205.95,
-      "t2": 11000.95,
-      "gtt_trigger": 11410.95,
-      "gtt_limit": 11410.9,
-      "sl_trigger": 11616.05,
-      "sl_limit": 11616.1,
-      "qty": 12,
-      "risk_per_share": 205.1,
-      "max_risk": 2461.0,
-      "potential_profit": 2460.0,
+      "entry": 1072.45,
+      "sl": 1084.0,
+      "t1": 1061.0,
+      "t2": 1049.55,
+      "gtt_trigger": 1072.45,
+      "gtt_limit": 1072.4,
+      "sl_trigger": 1084.0,
+      "sl_limit": 1084.05,
+      "qty": 258,
+      "risk_per_share": 11.55,
+      "max_risk": 2980.0,
+      "potential_profit": 2954.0,
       "confirmation": "PENDING",
       "side": "SHORT",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     },
     {
-      "sym": "TRENT",
-      "sec": "CONSUMER",
-      "ltp": 1661.9,
-      "chg": 0.97,
-      "open": 1645.9,
-      "high": 1666.9,
-      "low": 1631.0,
-      "vwap": 1774.2,
-      "orb_high": 1666.9,
-      "orb_low": 1631.0,
-      "orb_mid": 1648.95,
-      "orb_range": 35.9,
-      "score": 4,
-      "rsi": 39,
-      "vol_ratio": 0.8,
+      "sym": "WIPRO",
+      "sec": "IT",
+      "ltp": 184.0,
+      "chg": -0.68,
+      "open": 185.44,
+      "high": 186.34,
+      "low": 183.82,
+      "vwap": 194.02,
+      "orb_high": 186.34,
+      "orb_low": 183.82,
+      "orb_mid": 185.08,
+      "orb_range": 2.52,
+      "score": 5,
+      "rsi": 40,
+      "vol_ratio": 0.2,
       "conds": {
         "EMA20": true,
-        "SUPERT": false,
+        "SUPERT": true,
         "RSI": true,
         "MACD": true,
         "VOL": false,
         "VWAP": true
       },
-      "entry": 1630.95,
-      "sl": 1649.0,
-      "t1": 1613.0,
-      "t2": 1595.05,
-      "gtt_trigger": 1630.95,
-      "gtt_limit": 1630.9,
-      "sl_trigger": 1649.0,
-      "sl_limit": 1649.05,
-      "qty": 165,
-      "risk_per_share": 18.05,
+      "entry": 183.77,
+      "sl": 185.13,
+      "t1": 182.51,
+      "t2": 181.25,
+      "gtt_trigger": 183.77,
+      "gtt_limit": 183.72,
+      "sl_trigger": 185.13,
+      "sl_limit": 185.18,
+      "qty": 2205,
+      "risk_per_share": 1.36,
+      "max_risk": 2999.0,
+      "potential_profit": 2778.0,
+      "confirmation": "PENDING",
+      "side": "SHORT",
+      "bias": "NEUTRAL",
+      "phase": "CLOSED"
+    },
+    {
+      "sym": "TECHM",
+      "sec": "IT",
+      "ltp": 914.5,
+      "chg": -0.38,
+      "open": 916.75,
+      "high": 921.9,
+      "low": 907.5,
+      "vwap": 938.12,
+      "orb_high": 921.9,
+      "orb_low": 907.5,
+      "orb_mid": 914.7,
+      "orb_range": 14.4,
+      "score": 5,
+      "rsi": 47,
+      "vol_ratio": 0.5,
+      "conds": {
+        "EMA20": true,
+        "SUPERT": true,
+        "RSI": true,
+        "MACD": true,
+        "VOL": false,
+        "VWAP": true
+      },
+      "entry": 907.45,
+      "sl": 914.75,
+      "t1": 900.25,
+      "t2": 893.05,
+      "gtt_trigger": 907.45,
+      "gtt_limit": 907.4,
+      "sl_trigger": 914.75,
+      "sl_limit": 914.8,
+      "qty": 408,
+      "risk_per_share": 7.3,
       "max_risk": 2978.0,
-      "potential_profit": 2962.0,
+      "potential_profit": 2938.0,
       "confirmation": "PENDING",
       "side": "SHORT",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     },
     {
-      "sym": "IRCTC",
-      "sec": "CONSUMER",
-      "ltp": 431.8,
-      "chg": 0.7,
-      "open": 430.85,
-      "high": 434.0,
-      "low": 427.0,
-      "vwap": 436.27,
-      "orb_high": 434.0,
-      "orb_low": 427.0,
-      "orb_mid": 430.5,
-      "orb_range": 7.0,
-      "score": 4,
-      "rsi": 44,
-      "vol_ratio": 0.9,
+      "sym": "LTIM",
+      "sec": "IT",
+      "ltp": 4078.1,
+      "chg": -0.63,
+      "open": 4110.0,
+      "high": 4116.4,
+      "low": 4057.1,
+      "vwap": 4338.9,
+      "orb_high": 4116.4,
+      "orb_low": 4057.1,
+      "orb_mid": 4086.75,
+      "orb_range": 59.3,
+      "score": 5,
+      "rsi": 39,
+      "vol_ratio": 0.2,
       "conds": {
         "EMA20": true,
-        "SUPERT": false,
+        "SUPERT": true,
         "RSI": true,
         "MACD": true,
         "VOL": false,
         "VWAP": true
       },
-      "entry": 426.95,
-      "sl": 430.55,
-      "t1": 423.45,
-      "t2": 419.95,
-      "gtt_trigger": 426.95,
-      "gtt_limit": 426.9,
-      "sl_trigger": 430.55,
-      "sl_limit": 430.6,
-      "qty": 831,
-      "risk_per_share": 3.6,
-      "max_risk": 2992.0,
-      "potential_profit": 2908.0,
+      "entry": 4057.05,
+      "sl": 4086.8,
+      "t1": 4027.4,
+      "t2": 3997.75,
+      "gtt_trigger": 4057.05,
+      "gtt_limit": 4057.0,
+      "sl_trigger": 4086.8,
+      "sl_limit": 4086.85,
+      "qty": 99,
+      "risk_per_share": 29.75,
+      "max_risk": 2945.0,
+      "potential_profit": 2935.0,
       "confirmation": "PENDING",
       "side": "SHORT",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     },
     {
-      "sym": "SHREECEM",
-      "sec": "CEMENT",
-      "ltp": 22000.0,
-      "chg": 0.0,
-      "open": 22045.0,
-      "high": 22110.0,
-      "low": 21800.0,
-      "vwap": 23058.93,
-      "orb_high": 22110.0,
-      "orb_low": 21800.0,
-      "orb_mid": 21955.0,
-      "orb_range": 310.0,
-      "score": 4,
-      "rsi": 32,
-      "vol_ratio": 0.4,
+      "sym": "OFSS",
+      "sec": "IT",
+      "ltp": 9059.0,
+      "chg": -1.15,
+      "open": 9100.0,
+      "high": 9128.5,
+      "low": 9015.0,
+      "vwap": 9437.63,
+      "orb_high": 9128.5,
+      "orb_low": 9015.0,
+      "orb_mid": 9071.75,
+      "orb_range": 113.5,
+      "score": 5,
+      "rsi": 39,
+      "vol_ratio": 0.2,
       "conds": {
         "EMA20": true,
-        "SUPERT": false,
+        "SUPERT": true,
         "RSI": true,
         "MACD": true,
         "VOL": false,
         "VWAP": true
       },
-      "entry": 21799.95,
-      "sl": 21955.05,
-      "t1": 21644.95,
-      "t2": 21489.95,
-      "gtt_trigger": 21799.95,
-      "gtt_limit": 21799.9,
-      "sl_trigger": 21955.05,
-      "sl_limit": 21955.1,
-      "qty": 18,
-      "risk_per_share": 155.1,
-      "max_risk": 2792.0,
-      "potential_profit": 2790.0,
+      "entry": 9014.95,
+      "sl": 9071.8,
+      "t1": 8958.2,
+      "t2": 8901.45,
+      "gtt_trigger": 9014.95,
+      "gtt_limit": 9014.9,
+      "sl_trigger": 9071.8,
+      "sl_limit": 9071.85,
+      "qty": 51,
+      "risk_per_share": 56.85,
+      "max_risk": 2899.0,
+      "potential_profit": 2894.0,
       "confirmation": "PENDING",
       "side": "SHORT",
-      "bias": "BULLISH",
-      "phase": "CLOSED"
-    },
-    {
-      "sym": "DMART",
-      "sec": "CONSUMER",
-      "ltp": 29000.0,
-      "chg": -1.73,
-      "open": 29030.0,
-      "high": 29215.0,
-      "low": 28755.0,
-      "vwap": 30506.65,
-      "orb_high": 29215.0,
-      "orb_low": 28755.0,
-      "orb_mid": 28985.0,
-      "orb_range": 460.0,
-      "score": 3,
-      "rsi": 27,
-      "vol_ratio": 1.0,
-      "conds": {
-        "EMA20": true,
-        "SUPERT": false,
-        "RSI": false,
-        "MACD": true,
-        "VOL": false,
-        "VWAP": true
-      },
-      "entry": 28754.95,
-      "sl": 28985.05,
-      "t1": 28524.95,
-      "t2": 28294.95,
-      "gtt_trigger": 28754.95,
-      "gtt_limit": 28754.9,
-      "sl_trigger": 28985.05,
-      "sl_limit": 28985.1,
-      "qty": 12,
-      "risk_per_share": 230.1,
-      "max_risk": 2761.0,
-      "potential_profit": 2760.0,
-      "confirmation": "PENDING",
-      "side": "SHORT",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     }
   ],
   "trade_long": [
     {
-      "sym": "TVSMOTOR",
-      "sec": "AUTO",
-      "ltp": 5185.0,
-      "chg": -0.05,
-      "open": 5180.0,
-      "high": 5185.0,
-      "low": 5080.0,
-      "vwap": 5095.77,
-      "orb_high": 5185.0,
-      "orb_low": 5080.0,
-      "orb_mid": 5132.5,
-      "orb_range": 105.0,
+      "sym": "BAJFINANCE",
+      "sec": "FINANCE",
+      "ltp": 1102.0,
+      "chg": -0.19,
+      "open": 1099.2,
+      "high": 1107.4,
+      "low": 1087.5,
+      "vwap": 1085.24,
+      "orb_high": 1107.4,
+      "orb_low": 1087.5,
+      "orb_mid": 1097.45,
+      "orb_range": 19.9,
       "score": 5,
-      "rsi": 61,
-      "vol_ratio": 0.7,
+      "rsi": 57,
+      "vol_ratio": 0.3,
       "conds": {
         "EMA20": true,
         "SUPERT": true,
@@ -924,38 +924,81 @@
         "VOL": false,
         "VWAP": true
       },
-      "entry": 5185.05,
-      "sl": 5132.45,
-      "t1": 5237.55,
-      "t2": 5290.05,
-      "gtt_trigger": 5185.05,
-      "gtt_limit": 5185.1,
-      "sl_trigger": 5132.45,
-      "sl_limit": 5132.4,
-      "qty": 57,
-      "risk_per_share": 52.6,
-      "max_risk": 2998.0,
-      "potential_profit": 2992.0,
+      "entry": 1107.45,
+      "sl": 1097.4,
+      "t1": 1117.4,
+      "t2": 1127.35,
+      "gtt_trigger": 1107.45,
+      "gtt_limit": 1107.5,
+      "sl_trigger": 1097.4,
+      "sl_limit": 1097.35,
+      "qty": 297,
+      "risk_per_share": 10.05,
+      "max_risk": 2985.0,
+      "potential_profit": 2955.0,
       "confirmation": "PENDING",
       "side": "LONG",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     },
     {
-      "sym": "ABB",
-      "sec": "INFRA",
-      "ltp": 7599.0,
-      "chg": 2.4,
-      "open": 7499.0,
-      "high": 7600.0,
-      "low": 7394.0,
-      "vwap": 7497.88,
-      "orb_high": 7600.0,
-      "orb_low": 7394.0,
-      "orb_mid": 7497.0,
-      "orb_range": 206.0,
+      "sym": "ZOMATO",
+      "sec": "CONSUMER",
+      "ltp": 417.95,
+      "chg": 0.23,
+      "open": 414.0,
+      "high": 419.5,
+      "low": 413.55,
+      "vwap": 403.48,
+      "orb_high": 419.5,
+      "orb_low": 413.55,
+      "orb_mid": 416.52,
+      "orb_range": 5.95,
       "score": 5,
-      "rsi": 62,
+      "rsi": 69,
+      "vol_ratio": 0.6,
+      "conds": {
+        "EMA20": true,
+        "SUPERT": true,
+        "RSI": true,
+        "MACD": true,
+        "VOL": false,
+        "VWAP": true
+      },
+      "entry": 419.55,
+      "sl": 416.47,
+      "t1": 422.53,
+      "t2": 425.5,
+      "gtt_trigger": 419.55,
+      "gtt_limit": 419.6,
+      "sl_trigger": 416.47,
+      "sl_limit": 416.42,
+      "qty": 972,
+      "risk_per_share": 3.08,
+      "max_risk": 2994.0,
+      "potential_profit": 2897.0,
+      "confirmation": "PENDING",
+      "side": "LONG",
+      "bias": "NEUTRAL",
+      "phase": "CLOSED"
+    }
+  ],
+  "trade_short": [
+    {
+      "sym": "INFY",
+      "sec": "IT",
+      "ltp": 1074.0,
+      "chg": -1.14,
+      "open": 1090.1,
+      "high": 1095.4,
+      "low": 1072.5,
+      "vwap": 1164.8,
+      "orb_high": 1095.4,
+      "orb_low": 1072.5,
+      "orb_mid": 1083.95,
+      "orb_range": 22.9,
+      "score": 5,
+      "rsi": 36,
       "vol_ratio": 0.4,
       "conds": {
         "EMA20": true,
@@ -965,178 +1008,135 @@
         "VOL": false,
         "VWAP": true
       },
-      "entry": 7600.05,
-      "sl": 7496.95,
-      "t1": 7703.05,
-      "t2": 7806.05,
-      "gtt_trigger": 7600.05,
-      "gtt_limit": 7600.1,
-      "sl_trigger": 7496.95,
-      "sl_limit": 7496.9,
-      "qty": 27,
-      "risk_per_share": 103.1,
-      "max_risk": 2784.0,
-      "potential_profit": 2781.0,
+      "entry": 1072.45,
+      "sl": 1084.0,
+      "t1": 1061.0,
+      "t2": 1049.55,
+      "gtt_trigger": 1072.45,
+      "gtt_limit": 1072.4,
+      "sl_trigger": 1084.0,
+      "sl_limit": 1084.05,
+      "qty": 258,
+      "risk_per_share": 11.55,
+      "max_risk": 2980.0,
+      "potential_profit": 2954.0,
       "confirmation": "PENDING",
-      "side": "LONG",
-      "bias": "BULLISH",
+      "side": "SHORT",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
-    }
-  ],
-  "trade_short": [
+    },
     {
-      "sym": "ULTRACEMCO",
-      "sec": "CEMENT",
-      "ltp": 11590.0,
-      "chg": -3.38,
-      "open": 11769.0,
-      "high": 11821.0,
-      "low": 11411.0,
-      "vwap": 12002.49,
-      "orb_high": 11821.0,
-      "orb_low": 11411.0,
-      "orb_mid": 11616.0,
-      "orb_range": 410.0,
-      "score": 6,
-      "rsi": 41,
-      "vol_ratio": 1.6,
+      "sym": "WIPRO",
+      "sec": "IT",
+      "ltp": 184.0,
+      "chg": -0.68,
+      "open": 185.44,
+      "high": 186.34,
+      "low": 183.82,
+      "vwap": 194.02,
+      "orb_high": 186.34,
+      "orb_low": 183.82,
+      "orb_mid": 185.08,
+      "orb_range": 2.52,
+      "score": 5,
+      "rsi": 40,
+      "vol_ratio": 0.2,
       "conds": {
         "EMA20": true,
         "SUPERT": true,
         "RSI": true,
         "MACD": true,
-        "VOL": true,
-        "VWAP": true
-      },
-      "entry": 11410.95,
-      "sl": 11616.05,
-      "t1": 11205.95,
-      "t2": 11000.95,
-      "gtt_trigger": 11410.95,
-      "gtt_limit": 11410.9,
-      "sl_trigger": 11616.05,
-      "sl_limit": 11616.1,
-      "qty": 12,
-      "risk_per_share": 205.1,
-      "max_risk": 2461.0,
-      "potential_profit": 2460.0,
-      "confirmation": "PENDING",
-      "side": "SHORT",
-      "bias": "BULLISH",
-      "phase": "CLOSED"
-    },
-    {
-      "sym": "TRENT",
-      "sec": "CONSUMER",
-      "ltp": 1661.9,
-      "chg": 0.97,
-      "open": 1645.9,
-      "high": 1666.9,
-      "low": 1631.0,
-      "vwap": 1774.2,
-      "orb_high": 1666.9,
-      "orb_low": 1631.0,
-      "orb_mid": 1648.95,
-      "orb_range": 35.9,
-      "score": 4,
-      "rsi": 39,
-      "vol_ratio": 0.8,
-      "conds": {
-        "EMA20": true,
-        "SUPERT": false,
-        "RSI": true,
-        "MACD": true,
         "VOL": false,
         "VWAP": true
       },
-      "entry": 1630.95,
-      "sl": 1649.0,
-      "t1": 1613.0,
-      "t2": 1595.05,
-      "gtt_trigger": 1630.95,
-      "gtt_limit": 1630.9,
-      "sl_trigger": 1649.0,
-      "sl_limit": 1649.05,
-      "qty": 165,
-      "risk_per_share": 18.05,
-      "max_risk": 2978.0,
-      "potential_profit": 2962.0,
+      "entry": 183.77,
+      "sl": 185.13,
+      "t1": 182.51,
+      "t2": 181.25,
+      "gtt_trigger": 183.77,
+      "gtt_limit": 183.72,
+      "sl_trigger": 185.13,
+      "sl_limit": 185.18,
+      "qty": 2205,
+      "risk_per_share": 1.36,
+      "max_risk": 2999.0,
+      "potential_profit": 2778.0,
       "confirmation": "PENDING",
       "side": "SHORT",
-      "bias": "BULLISH",
+      "bias": "NEUTRAL",
       "phase": "CLOSED"
     }
   ],
   "skipped": [
     {
-      "sym": "KOTAKBANK",
+      "sym": "AXISBANK",
       "sec": "BANKING",
-      "ltp": 521.7,
-      "chg": 3.04,
-      "reason": "First candle 2.5% \u2014 already moved"
-    },
-    {
-      "sym": "CHOLAFIN",
-      "sec": "FINANCE",
-      "ltp": 1732.0,
-      "chg": 1.17,
-      "reason": "First candle 2.1% \u2014 already moved"
+      "ltp": 1423.2,
+      "chg": 1.53,
+      "reason": "First candle 2.4% \u2014 already moved"
     },
     {
       "sym": "RECLTD",
       "sec": "FINANCE",
-      "ltp": 408.2,
-      "chg": 3.32,
+      "ltp": 411.85,
+      "chg": 0.89,
       "reason": "First candle 2.7% \u2014 already moved"
-    },
-    {
-      "sym": "SHRIRAMFIN",
-      "sec": "FINANCE",
-      "ltp": 841.8,
-      "chg": 2.91,
-      "reason": "First candle 2.3% \u2014 already moved"
-    },
-    {
-      "sym": "TCS",
-      "sec": "IT",
-      "ltp": 2518.9,
-      "chg": 3.56,
-      "reason": "First candle 2.0% \u2014 already moved"
-    },
-    {
-      "sym": "HCLTECH",
-      "sec": "IT",
-      "ltp": 1434.5,
-      "chg": 2.68,
-      "reason": "First candle 2.1% \u2014 already moved"
     },
     {
       "sym": "MM",
       "sec": "AUTO",
-      "ltp": 3480.3,
-      "chg": 2.27,
+      "ltp": 3467.3,
+      "chg": -0.37,
+      "reason": "First candle 2.1% \u2014 already moved"
+    },
+    {
+      "sym": "TATAMOTORS",
+      "sec": "AUTO",
+      "ltp": 247.75,
+      "chg": 0.55,
       "reason": "First candle 2.2% \u2014 already moved"
     },
     {
       "sym": "BAJAJ-AUTO",
       "sec": "AUTO",
-      "ltp": 10840.0,
-      "chg": 4.23,
-      "reason": "First candle 4.2% \u2014 already moved"
+      "ltp": 10845.0,
+      "chg": 0.05,
+      "reason": "First candle 2.1% \u2014 already moved"
+    },
+    {
+      "sym": "EICHERMOT",
+      "sec": "AUTO",
+      "ltp": 8846.0,
+      "chg": 4.25,
+      "reason": "First candle 5.4% \u2014 already moved"
     },
     {
       "sym": "ASHOKLEY",
       "sec": "AUTO",
-      "ltp": 133.44,
-      "chg": 1.94,
-      "reason": "First candle 2.5% \u2014 already moved"
+      "ltp": 134.47,
+      "chg": 0.77,
+      "reason": "First candle 2.3% \u2014 already moved"
     },
     {
-      "sym": "HINDALCO",
+      "sym": "COALINDIA",
       "sec": "METAL",
-      "ltp": 908.95,
-      "chg": 3.87,
-      "reason": "First candle 3.4% \u2014 already moved"
+      "ltp": 390.0,
+      "chg": 0.78,
+      "reason": "First candle 2.2% \u2014 already moved"
+    },
+    {
+      "sym": "NESTLEIND",
+      "sec": "FMCG",
+      "ltp": 1310.0,
+      "chg": 2.04,
+      "reason": "First candle 2.6% \u2014 already moved"
+    },
+    {
+      "sym": "TATAPOWER",
+      "sec": "ENERGY",
+      "ltp": 324.75,
+      "chg": 1.17,
+      "reason": "First candle 2.1% \u2014 already moved"
     }
   ],
   "capital": 100000,
